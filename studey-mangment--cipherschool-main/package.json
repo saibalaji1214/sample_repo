@@ -1,0 +1,12 @@
+{
+  "name": "cipherschools-study-management",
+  "version": "1.0.0",
+  "description": "Root script to run both backend and frontend",
+  "scripts": {
+    "start": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,magenta\" \"npm start --prefix cipherschool_backend-main\" \"npm start --prefix cipherschool_frontend-main\"",
+    "install-all": "npm install && npm install --prefix cipherschool_backend-main && npm install --prefix cipherschool_frontend-main"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
